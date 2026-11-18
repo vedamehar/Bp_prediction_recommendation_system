@@ -135,7 +135,7 @@ def extract_features(signal, fs=30):
 - [@aum-mishra](https://github.com/Aum-Mishra) – ML Engineer
 - [@piyushmishra](https://github.com/Piyush07Mishra) – Researcher & Backend Integration
 - [@saniyameshram](https://github.com/saniyameshram) – UI/UX Designer
-- [@krishmhashakhetri](https://github.com/krishmhashakhetri) – Data Analyst
+- [@krishmhashakhetri886](https://github.com/krishmhashakhetri886) – Data Analyst
 
 
 - 🧑‍🏫 Guide: Prof. Minal Barhate
