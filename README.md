@@ -138,8 +138,7 @@ def extract_features(signal, fs=30):
 - [@krishmhashakhetri886](https://github.com/krishmhashakhetri886) – Data Analyst
 
 
-- 🧑‍🏫 Guide: Prof. Minal Barhate
-- 🎓 Department of Engineering Sciences and Humanities
+- Department of Information Technology
 - 🏫 Vishwakarma Institute of Technology, Pune
 
 
